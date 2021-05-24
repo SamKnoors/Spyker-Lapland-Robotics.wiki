@@ -4,13 +4,27 @@ Welcome to the Spyker Lapland Robotics wiki! On this wiki, you can follow a step
 ## Requirements:
 Basic knowledge of ROS and Linux.  
 A tracked vehicle called Spyker.  
-Jetson TX2 with Ubuntu jetpack 18.04 installed.  
+Jetson TX2 with the [Ubuntu 18.04 jetpack](https://developer.nvidia.com/embedded/jetpack) installed.  
 Arduino IDE with the espressif package.  
 ESP32 or another microcontroller with at least 3 hardware UART. (Serial connection included)  
 Stereolabs ZED2 stereo cam.  
 Slamtech RPLiDAR A3.  
 Flipsky BLDC motors 140KV.  
-Flipsky FSESC 6.6.  
+Flipsky FSESC 6.6. 
+
+## Preparing ROS
+Follow [this tutorial](http://wiki.ros.org/melodic/Installation/Ubuntu) to install ROS Melodic onto the Jetson TX2.  
+Next, clone this repository into the home folder and go to the catkin_ws directory.  
+`git clone <repolink!>`   
+`cd ~/catkin_ws`  
+Run `catkin_make` to install all the nodes.
+
+## Wiring
+the wiring is pretty straightforward. First, hook the motors up to the ESC. The order of the coil wires does not matter since the controller will handle this. The sensor cables have connectors that only fit in the desired sockets. But, be sure to put the connector onto the socket with its corresponding motor. In the figure below you can see how to hook up the ESP32 to the motor controller.  
+
+
+
+
 
 
 
