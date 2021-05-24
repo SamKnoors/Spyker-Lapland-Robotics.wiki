@@ -1,4 +1,5 @@
-Welcome to the Spyker-Lapland-Robotics wiki!
+# Welcome
+Welcome to the Spyker Lapland Robotics wiki! On this wiki, you can follow a step-by-step guide to reproduce this project by yourself. The guide is divided into separate topics to keep it structured.
 
 ## Requirements:
 Basic knowledge of ROS and Linux.  
@@ -10,6 +11,8 @@ Stereolabs ZED2 stereo cam.
 Slamtech RPLiDAR A3.  
 Flipsky BLDC motors 140KV.  
 Flipsky FSESC 6.6.  
+
+
 
 
 
