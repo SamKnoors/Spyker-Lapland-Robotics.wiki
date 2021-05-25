@@ -1,18 +1,18 @@
 # Welcome to the How to Spyker workshop!
-## in case your password wasn't the username or jetson.
+## In case your password wasn't the username or jetson.
 `rosdep install --from-paths src --ignore-src -r -y`  
 `cd catkin_ws`  
 `catkin_make`  
 `sudo apt-get install ros-melodic-navigation`  
 
 ## Let’s create your own package!  
-packages belong in the src folder so, move to that folder.  
+Packages belong in the src folder so, move to that folder.  
 `cd ~/catkin_ws/src`  
-create a package by using:  
+Create a package by using:  
 `catkin_create_pkg spyker_tutorial std_msgs roscpp`  
-go back one folder.  
+Go back one folder.  
 `cd ..`  
-build catkin workspace.  
+Build catkin workspace.  
 `catkin_make`  
 
 Go to the package folder.  
@@ -109,11 +109,10 @@ int main(int argc, char **argv)
 }</code></pre>
 The next step is to make it a node. Save this file and close. Go back one folder.  
 `cd ..`  
-now run:  
+Now run:  
 `gedit CMakeLists.txt`  
-copy paste the following code somewhere around line 122.
-<pre><code>
-add_executable(publisher src/publisher.cpp)
+Copy paste the following code somewhere around line 122.
+<pre><code>add_executable(publisher src/publisher.cpp)
 add_dependencies(spyker_tutorial ${${PROJECT_NAME}_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 target_link_libraries(publisher ${catkin_LIBRARIES})
 </code></pre>
