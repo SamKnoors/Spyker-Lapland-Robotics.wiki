@@ -124,7 +124,7 @@ Go back to `cd ~/catkin_ws/` and build with:
 When the build is successful, open a new terminal and Change ROS master IP.  
 `export ROS_MASTER_URI=http://<ask for IP!!!>:11311`  
 Start the master.  
-`roscore`
+`roscore`  
 Now, start your mode.  
 `rosrun spyker_tutorial publisher`  
 If everything went good, your name should show up on the screen.
