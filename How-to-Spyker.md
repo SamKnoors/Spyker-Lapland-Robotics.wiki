@@ -1,11 +1,14 @@
 # Welcome to the How to Spyker workshop!
-## in case the password wasn't the username or jetson.
+## in case your password wasn't the username or jetson.
 `rosdep install --from-paths src --ignore-src -r -y`  
 `cd catkin_ws`  
 `catkin_make`  
 `sudo apt-get install ros-melodic-navigation`  
 
-## control Spyker
+## Let’s create your own package!  
+
+
+## Take control over Spyker!
 Install the teleop twist package with following command.  
 `sudo apt-get install ros-melodic-teleop-twist-keyboard`  
 Change ROS master IP.  
