@@ -136,5 +136,11 @@ Change ROS master IP.
 `rosrun teleop_twist_keyboard teleop_twist_keyboard.py`  
 Use the 'i','u','o' keys for driving forward. The'k' key stops the robot and 'm','<','>' are for driving backwards. (US keyboard).  
 
-## 
-
+## Make your own map.
+Normally all the necessary packages are installed, the only thing we need to do is run them.  
+First, we start with running the LiDAR.  
+Give permissions to the USB port.  
+`sudo chmod 666 /dev/ttyUSB0`  
+Then launch the RPLiDAR launchfile.  
+`roslaunch rplidar_ros rplidar_a3.launch`  
+Open a new terminal and launch hector slam.
