@@ -23,9 +23,9 @@ Make a new directory called src.
 Open a new cpp file.  
 `gedit publisher.cpp`  
 Now, an empty text file should open. copy paste the following code into it and replace the text hello world with your name.  
-<pre><code>#include "ros/ros.h"
+```
+#include "ros/ros.h"
 #include "std_msgs/String.h"
-
 #include <sstream>
 
 /**
@@ -86,7 +86,7 @@ int main(int argc, char **argv)
     std_msgs::String msg;
 
     std::stringstream ss;
-    ss << "hello world" << count;
+    ss << "hello world " << count;
     msg.data = ss.str();
 
     ROS_INFO("%s", msg.data.c_str());
@@ -107,18 +107,19 @@ int main(int argc, char **argv)
 
 
   return 0;
-}</code></pre>
+}
+```
 The next step is to make it a node. Save this file and close. Go back one folder.  
 `cd ..`  
 Now run:  
 `gedit CMakeLists.txt`  
-Copy paste the following code somewhere around line 122.
+Copy paste the following code somewhere around line 121.
 <pre><code>add_executable(publisher src/publisher.cpp)
-add_dependencies(spyker_tutorial ${${PROJECT_NAME}_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
+add_dependencies(publisher ${${PROJECT_NAME}_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 target_link_libraries(publisher ${catkin_LIBRARIES})
 </code></pre>
 Safe and close the file.
-Go back to `roscd catkin_ws` and build with:  
+Go back to `cd ~/catkin_ws/` and build with:  
 `catkin_make`  
 When the build is successful, open a new terminal and Change ROS master IP.  
 `export ROS_MASTER_URI=http://<ask for IP!!!>:11311`  
