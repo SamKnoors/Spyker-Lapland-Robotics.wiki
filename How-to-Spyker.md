@@ -19,6 +19,7 @@ Go to the package folder.
 `roscd spyker_tutorial`  
 Make a new directory called src.  
 `mkdir -p src`  
+`cd src`  
 Open a new cpp file.  
 `gedit publisher.cpp`  
 Now, an empty text file should open. copy paste the following code into it and replace the text hello world with your name.  
