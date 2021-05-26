@@ -123,7 +123,7 @@ Go back to `cd ~/catkin_ws/` and build with:
 `catkin_make`  
 `source ./devel/setup.bash`  
 When the build is successful, open a new terminal and Change ROS master IP.  
-`export ROS_MASTER_URI=http://<ask for IP!!!>:11311`   
+`export ROS_MASTER_URI=http://172.16.200.38:11311`   
 now run your node.  
 `rosrun spyker_tutorial publisher`  
 If everything went good, your name should show up on the screen.
