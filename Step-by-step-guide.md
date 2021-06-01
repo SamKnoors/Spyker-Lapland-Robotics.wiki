@@ -1,5 +1,6 @@
 # Welcome
-Welcome to the Spyker Lapland Robotics wiki! Here, you can follow a step-by-step guide to reproduce this project by yourself.
+Welcome to the Spyker Lapland Robotics wiki! Here, you can follow a step-by-step guide to reproduce this project by yourself.  
+![Spyker](https://github.com/SamKnoors/Spyker-Lapland-Robotics/blob/main/20210528_124252.jpg)
 
 ## Requirements:
 Basic knowledge of ROS and Linux.  
