@@ -9,7 +9,7 @@ ESP32 or another microcontroller with at least 3 hardware UART. (Serial connecti
 Stereolabs ZED2 stereo cam.  
 Slamtech RPLiDAR A3.  
 Flipsky BLDC motors 140KV.  
-Flipsky FSESC 6.6.
+Flipsky FSESC 6.6.  
 Batterypack between 12 and 42 V   
 
 ## Preparing ROS
