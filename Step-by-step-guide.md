@@ -26,7 +26,7 @@ the wiring is pretty straightforward. First, hook the motors up to the ESC. The 
   
 In the next picture, you can see how to wire three ultrasound sensors to ESP32. The left sensor goes to pin 12, the right sensor to pin 14, and the centre sensor goes to pin 27.  
 
-![wiring ultrasound](https://github.com/SamKnoors/Spyker-Lapland-Robotics/blob/main/Schematic_BP_ultrasound_schematic_2021-05-15.png)
+![wiring ultrasound](https://github.com/SamKnoors/Spyker-Lapland-Robotics/blob/main/pictures/Schematic_BP_ultrasound_schematic_2021-05-15.png)
 
 ## ESP32
 The ESP32 is responsible for controlling the motors over UART and gets commands from the ROS master. Load the code from the folder ESP_Code into the controller using the Arduino IDE. This code transforms the velocity command message from ROS to differential drive values and sends that to the motor driver. it also checks if the ultrasound sensors have a clear path and if not the ESP32 will stop the motors immediately. An RC receiver can also be attached to the microcontroller in order to control the robot manually. By tapping two times forward throttle, this mode is activated and will stop after 10 seconds of inactivity. The ESP32 is connected to the Jetson, using a USB cable.
