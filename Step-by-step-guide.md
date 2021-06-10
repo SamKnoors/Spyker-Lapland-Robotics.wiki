@@ -49,6 +49,7 @@ make sure that the rviz file located in this repository is available on the exte
 `rosrun rviz rviz -d <path to rviz file>`  
 At this point, a map should show up. this is a live map and after setting a 2D nav goal, the robot should drive towards that direction and stops when it reaches its destination. 
 
+[Demo video](https://www.youtube.com/watch?v=gy2zPhXE4eY)
 
 
 
