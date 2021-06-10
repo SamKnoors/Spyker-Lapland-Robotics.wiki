@@ -22,7 +22,7 @@ Run `catkin_make` to install all the nodes.
 ## Wiring
 the wiring is pretty straightforward. First, hook the motors up to the ESC. The order of the coil wires does not matter since the controller will handle this. The sensor cables have connectors that only fit in the desired sockets. But, be sure to put the connector onto the socket with its corresponding motor. In the figure below, you can see how to hook up the ESP32 to the motor controller. The RX to TX and TX to RX.    
 
-![schematic](https://github.com/SamKnoors/Spyker-Lapland-Robotics/blob/main/Schematic%20fsesc6.6.png)
+![schematic](https://github.com/SamKnoors/Spyker-Lapland-Robotics/blob/main/pictures/Schematic%20fsesc6.6.png)
   
 In the next picture, you can see how to wire three ultrasound sensors to ESP32. The left sensor goes to pin 12, the right sensor to pin 14, and the centre sensor goes to pin 27.  
 
